@@ -1,0 +1,20 @@
+01 - Wrong Refusal.
+02 - Keep going with hole in fillet? The visual could be enough to alarm the user.
+03 - Keep going with hole in fillet? The visual could be enough to alarm the user.
+04 - Refusing 90+ degrees is correct. Need to warn user accordingly in UI that the angle needs to be above 0 and below 90.
+05 - Going passed 10 would collapse body, debatable. Personally I think this is a correct refusal.
+06 - Works at 19.99 should also work at 20. Above 20 to collapse body is debatable.
+07 - Correct refusal. Fusion unpicks when opening fillet tool and does not allow user to pick while tool is open.
+08 - Setback equal to radius is refused. It looks like setback needs to be radius + (radius*0.25) to work. Needs fixing.
+09 - WTF. I must be missing something here. I don't get what's causing the error. A new fillet with same settings works..
+10 - Empty setback says 1.5x radius but 1.25x works. With radius of 2 the warning text says "More than 2mm" (1x) these error messages are all kinds of messed up.
+11 - WTF. I must be missing something here. I don't get what's causing the error. A new fillet with same settings works..
+12 - It looks like this is the same issue as 08, 10, 13 (and probably 09, 11)
+13 - It looks like this is the same issue as 08, 10, 12 (and probably 09, 11)
+14 - Pretty sure this is wrong refusal. Should be supported.
+15 - Wrong refusal. Should be supported.
+16 - Correct refusal. Fusion unpicks when opening fillet tool and does not allow user to pick while tool is open.
+17 - Correct refusal. Fusion unpicks when opening fillet tool and does not allow user to pick while tool is open.
+18 - Works in Fusion. Should be supported.
+19 - Wrong Refusal. Should be supported.
+20 - Wrong Refusal.

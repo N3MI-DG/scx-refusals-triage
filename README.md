@@ -281,6 +281,7 @@ Genuine refusals are left out.
 | `gaps/` | 385 | sizes refused between two sizes that build, with an index and a README of their own; `gaps/works/` holds working neighbours that need a file of their own |
 | `silent/` | 3 | not refusals: fillets SolidCraft builds without a warning although faces of the solid cross each other |
 | `runs/` | | one folder per build tested (below) |
+| [`reviews/`](reviews/README.md) | | manual reviews in the app: the 20 genuine refusals, with notes on each |
 | `triage/` | | one entry per refused file: the exact message, the cause and the reasons for the verdict |
 | `tools/` | | `harvest.py` and `assemble.py` built the library, `gaps/` the gap sweeps, `triage/` the triage, `recheck/` the runs |
 
