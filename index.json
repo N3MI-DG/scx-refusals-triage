@@ -1,0 +1,2439 @@
+[
+ {
+  "file": "defect/pole-corner-round-0.69.0.sc",
+  "label": "defect",
+  "kind": "fillet",
+  "feature": "Pole corner",
+  "size": "4",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "scx refuses the fillet (blend_finish): the blended draft is not a body: loop 0 of face f1 is open in uv after use 4: 0.9999999999993117 apart, more than 0.0000004111845058621918 (failing edge: pick #1/3 at (8.000, 0.000, 49.356))",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "pole-corner-round-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F1:side|F2:-y",
+    "F1:side|F2:-x",
+    "F2:-x|F2:-y"
+   ],
+   "edges": [
+    [
+     8.0,
+     0.0,
+     49.35585071701227
+    ],
+    [
+     0.0,
+     8.0,
+     49.35585071701227
+    ],
+    [
+     0.0,
+     0.0,
+     60.0
+    ]
+   ],
+   "id": 3,
+   "name": "Pole corner",
+   "overflow": "keep_edges",
+   "radius": "4",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "defect/round-both-pieces-0.69.0.sc",
+  "label": "defect",
+  "kind": "fillet",
+  "feature": "Rd",
+  "size": "1.304",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "scx refuses the fillet (blend_trim): the edge at the vertex cannot be trimmed back to a rail's end",
+  "scx_row": "",
+  "scx_operation": "blend_trim",
+  "scx_class": "defect",
+  "scx_kind": 5,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "round-both-pieces-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F1:+z|F1:-y~1"
+   ],
+   "edges": [
+    [
+     14.7,
+     0.0,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Rd",
+   "overflow": "keep_edges",
+   "radius": "1.304",
+   "tangent_chain": false,
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-1668-fillet-outer-top-edge-of-thin-wall-r7-past-inside-corner.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "7",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "6.818427 mm",
+  "setback_needed": "",
+  "error": "too large: the fillet is larger than the faces beside its edges allow, at (0.000, 29.899, 40.000): the blend would break through a wall into the hollow behind it and open the part (the blend face of an edge breaks through the wall behind it); it builds at a radius of 6.818427 mm",
+  "scx_row": "",
+  "scx_operation": "blend_breaks_through",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/1668-fillet-outer-top-edge-of-thin-wall-r7-past-inside-corner",
+  "also": [],
+  "what": "an R7 round of the outer top edge of a 2 mm wall alone: past the sharp inside corner it would cut through the wall into the hollow, opening a slit along it, so it is refused, naming a radius it builds at: the estimate of the limit less a fit margin of a thousand times the edge's tolerance, 1e-5 now that the shell keeps its exact edges at the body's tolerance (#31774; 6.808444 when the shell doubled them to 2e-5)",
+  "issues": [
+   "tangency-labs/solidcraft#1668",
+   "tangency-labs/solidcraft#1080"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "body": "Case",
+   "edge_names": [
+    "F1:+y|F1:+z"
+   ],
+   "edges": [
+    [
+     0.0,
+     32.0,
+     42.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "7",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-2852-fillet-outer-round-r30-past-inner-round-refused.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet2",
+  "size": "30",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "25.232641 mm",
+  "setback_needed": "",
+  "error": "too large: the fillet is larger than the faces beside its edges allow, at (16.829, 10.000, 46.954): the blend would break through a wall into the hollow behind it and open the part (the blend face of an edge breaks through the wall behind it); it builds at a radius of 25.232641 mm",
+  "scx_row": "",
+  "scx_operation": "blend_breaks_through",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/2852-fillet-outer-round-r30-past-inner-round-refused",
+  "also": [],
+  "what": "a 3 mm U shell (60 x 20 x 50) whose inside top edges are rounded R15: its outside edges rounded R30 would cross into the hollow and cut the top plate off the walls, so it is refused, naming a radius it builds at",
+  "issues": [
+   "tangency-labs/solidcraft#2852",
+   "tangency-labs/solidcraft#1080"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+z|F1:-x",
+    "F1:+x|F1:+z"
+   ],
+   "edges": [
+    [
+     0.0,
+     10.0,
+     50.0
+    ],
+    [
+     60.0,
+     10.0,
+     50.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet2",
+   "overflow": "keep_edges",
+   "radius": "30",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-2893-chamfer-distance-and-angle-past-the-wall-refused.sc",
+  "label": "geometry",
+  "kind": "chamfer",
+  "feature": "Chamfer1",
+  "size": "2",
+  "size2": "90.573 deg",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "refused: the chamfer cannot be built on the faces beside its edge: at the edge: the chamfer's angle 1.580797063408824 at the edge is not below 1.5707963267948966, pi less the wedge (trace_size)",
+  "scx_row": "",
+  "scx_operation": "trace_size",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/2893-chamfer-distance-and-angle-past-the-wall-refused",
+  "also": [],
+  "what": "the top rim of a cylinder r10 x 20 chamfered 2 across the top at 90.573 deg from it: refused",
+  "issues": [
+   "tangency-labs/solidcraft#2893"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "angle": "90.573 deg",
+   "distance": "2",
+   "edge_names": [
+    "F1:side|F1:top"
+   ],
+   "edges": [
+    [
+     10.0,
+     0.0,
+     20.0
+    ]
+   ],
+   "id": 2,
+   "measure": "exact",
+   "name": "Chamfer1",
+   "type": "chamfer"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-2893-chamfer-two-distances-past-the-top-refused.sc",
+  "label": "geometry",
+  "kind": "chamfer",
+  "feature": "Chamfer1",
+  "size": "12",
+  "size2": "3",
+  "edges": 1,
+  "largest_that_fits": "0.833 x sizes given",
+  "setback_needed": "",
+  "error": "too large: the chamfer is larger than the faces beside its edges allow (a chain of ask 0: the face curves tighter than the offset 12 off it at the edge: an offset below 10 fits); the largest that fits is 0.833 times the distances given",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/2893-chamfer-two-distances-past-the-top-refused",
+  "also": [],
+  "what": "the top rim of a cylinder r10 x 20 chamfered 12 across the top and 3 down the wall: refused",
+  "issues": [
+   "tangency-labs/solidcraft#2893"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "distance": "12",
+   "distance2": "3",
+   "edge_names": [
+    "F1:side|F1:top"
+   ],
+   "edges": [
+    [
+     10.0,
+     0.0,
+     20.0
+    ]
+   ],
+   "id": 2,
+   "measure": "exact",
+   "name": "Chamfer1",
+   "type": "chamfer"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-477-fillet-cube-corner-rounds-as-wide-as-faces-refused.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "20",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "19.99 mm",
+  "setback_needed": "",
+  "error": "too large: the fillet is larger than the faces beside its edges allow; the largest radius that fits is 19.99 mm",
+  "scx_row": "",
+  "scx_operation": "blend_too_large",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/477-fillet-cube-corner-rounds-as-wide-as-faces-refused",
+  "also": [],
+  "what": "the three edges at a 20 mm cube's corner rounded R20, as wide as their faces: refused as too large, naming a radius it builds at",
+  "issues": [
+   "tangency-labs/solidcraft#477"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:-y|F1:-z",
+    "F1:-x|F1:-z",
+    "F1:-x|F1:-y"
+   ],
+   "edges": [
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     10.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "20",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-896-fillet-smooth-seam-refused.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet2",
+  "size": "1",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "invalid input: the edge at (20.000, 3.000, 20.000) is smooth: its faces meet tangentially, so there is nothing to round",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/896-fillet-smooth-seam-refused",
+  "also": [],
+  "what": "a fillet picked on the seam where a rounded edge runs tangent into the flat top has no corner to round and is refused as an invalid pick",
+  "issues": [
+   "tangency-labs/solidcraft#896",
+   "tangency-labs/solidcraft#936"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+z|F2:blend(F1:+z|F1:-y)#[F1:+z,F1:-y,F2:blend(F1:+z|F1:-x)]"
+   ],
+   "edges": [
+    [
+     20.0,
+     3.0,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet2",
+   "overflow": "keep_edges",
+   "radius": "1",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-9-fillet-corner-setback-1-5-not-past-r2-curvature.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "over 2 mm",
+  "error": "invalid input: the setback must be more than 2 mm at the corner (60.000, 40.000, 20.000): the rounds' contact lines meet 2 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/9-fillet-corner-setback-1-5-not-past-r2-curvature",
+  "also": [],
+  "what": "three r2 rounds at a box corner, curvature (g2) corner, set back 1.5: not past where the rounds meet (r): refused",
+  "issues": [
+   "tangency-labs/solidcraft#9"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "corner": "g2",
+   "edge_names": [
+    "F1:+x|F1:+z",
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     20.0,
+     20.0
+    ],
+    [
+     30.0,
+     40.0,
+     20.0
+    ],
+    [
+     60.0,
+     40.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "setbacks": [
+    {
+     "distance": "1.5",
+     "vertex": [
+      60.0,
+      40.0,
+      20.0
+     ]
+    }
+   ],
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-9-fillet-corner-setback-1-5-not-past-r2-rolling.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "over 2 mm",
+  "error": "invalid input: the setback must be more than 2 mm at the corner (60.000, 40.000, 20.000): the rounds' contact lines meet 2 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/9-fillet-corner-setback-1-5-not-past-r2-rolling",
+  "also": [],
+  "what": "three r2 rounds at a box corner, rolling-ball corner, set back 1.5: not past where the rounds meet (r): refused",
+  "issues": [
+   "tangency-labs/solidcraft#9"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+x|F1:+z",
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     20.0,
+     20.0
+    ],
+    [
+     30.0,
+     40.0,
+     20.0
+    ],
+    [
+     60.0,
+     40.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "setbacks": [
+    {
+     "distance": "1.5",
+     "vertex": [
+      60.0,
+      40.0,
+      20.0
+     ]
+    }
+   ],
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-9-fillet-corner-setback-2-not-past-r2-curvature.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "over 2 mm",
+  "error": "invalid input: the setback must be more than 2 mm at the corner (60.000, 40.000, 20.000): the rounds' contact lines meet 2 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/9-fillet-corner-setback-2-not-past-r2-curvature",
+  "also": [],
+  "what": "three r2 rounds at a box corner, curvature (g2) corner, set back 2: not past where the rounds meet (r): refused",
+  "issues": [
+   "tangency-labs/solidcraft#9"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "corner": "g2",
+   "edge_names": [
+    "F1:+x|F1:+z",
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     20.0,
+     20.0
+    ],
+    [
+     30.0,
+     40.0,
+     20.0
+    ],
+    [
+     60.0,
+     40.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "setbacks": [
+    {
+     "distance": "2",
+     "vertex": [
+      60.0,
+      40.0,
+      20.0
+     ]
+    }
+   ],
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-9-fillet-corner-setback-2-not-past-r2-rolling.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "over 2 mm",
+  "error": "invalid input: the setback must be more than 2 mm at the corner (60.000, 40.000, 20.000): the rounds' contact lines meet 2 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/9-fillet-corner-setback-2-not-past-r2-rolling",
+  "also": [],
+  "what": "three r2 rounds at a box corner, rolling-ball corner, set back 2: not past where the rounds meet (r): refused",
+  "issues": [
+   "tangency-labs/solidcraft#9"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+x|F1:+z",
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     20.0,
+     20.0
+    ],
+    [
+     30.0,
+     40.0,
+     20.0
+    ],
+    [
+     60.0,
+     40.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "setbacks": [
+    {
+     "distance": "2",
+     "vertex": [
+      60.0,
+      40.0,
+      20.0
+     ]
+    }
+   ],
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-cov-fillet-g2-five-edge-apex-corner.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 5,
+  "largest_that_fits": "",
+  "setback_needed": "over 3.5056 mm",
+  "error": "invalid input: the setback must be more than 3.5056 mm at the corner (0.000, 0.000, 30.000): the rounds' contact lines meet 3.5056 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/cov-fillet-g2-five-edge-apex-corner",
+  "also": [],
+  "what": "the 5 slant edges of a 5-sided pyramid filleted 2 as a curvature-continuous (G2) fillet: a convex corner of 5 edges at the apex",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F3:side:l1|F3:side:l5",
+    "F3:side:l1|F3:side:l2",
+    "F3:side:l2|F3:side:l3",
+    "F3:side:l3|F3:side:l4",
+    "F3:side:l4|F3:side:l5"
+   ],
+   "edges": [
+    [
+     6.123233995736766e-16,
+     10.0,
+     15.0
+    ],
+    [
+     -9.510565162951535,
+     3.090169943749475,
+     15.0
+    ],
+    [
+     -5.877852522924733,
+     -8.090169943749473,
+     15.0
+    ],
+    [
+     5.877852522924729,
+     -8.090169943749476,
+     15.0
+    ],
+    [
+     9.510565162951536,
+     3.090169943749472,
+     15.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-cov-fillet-g2-four-edge-apex-corner.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 4,
+  "largest_that_fits": "",
+  "setback_needed": "over 3.9027 mm",
+  "error": "invalid input: the setback must be more than 3.9027 mm at the corner (0.000, 0.000, 30.000): the rounds' contact lines meet 3.9027 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/cov-fillet-g2-four-edge-apex-corner",
+  "also": [],
+  "what": "the 4 slant edges of a 4-sided pyramid filleted 2 as a curvature-continuous (G2) fillet: a convex corner of 4 edges at the apex",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F3:side:l1|F3:side:l4",
+    "F3:side:l1|F3:side:l2",
+    "F3:side:l2|F3:side:l3",
+    "F3:side:l3|F3:side:l4"
+   ],
+   "edges": [
+    [
+     6.123233995736766e-16,
+     10.0,
+     15.0
+    ],
+    [
+     -10.0,
+     1.2246467991473533e-15,
+     15.0
+    ],
+    [
+     -1.8369701987210296e-15,
+     -10.0,
+     15.0
+    ],
+    [
+     10.0,
+     -2.4492935982947065e-15,
+     15.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-cov-junction-boss-tilt-20-root-round.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "1.5",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "0.262251 mm",
+  "setback_needed": "",
+  "error": "too large: the fillet is larger than the faces beside its edges allow: it runs past the side edge of the face it ends on (chain 0's faces: the rail along the edge passes over its side edge on the end face, an edge of the other convexity, and the round would run on past that face: a radius below 2.625141740004185e-1 mm fits); only a radius below 0.262514 mm can end there; the largest radius that fits is 0.262251 mm",
+  "scx_row": "",
+  "scx_operation": "geom_overflows_side_edge",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/cov-junction-boss-tilt-20-root-round",
+  "also": [],
+  "what": "cylinder R6 tilted 20 degrees joined into a plate, its root edge rounded 1.5",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+z|F2:side"
+   ],
+   "edges": [
+    [
+     0.0,
+     6.0,
+     0.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "1.5",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-every-box-corner-three-edges-r3-curvature-setback-3-5.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "3",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "at least 3.5595 mm",
+  "error": "invalid input: the setback at (40.000, 30.000, 20.000) of the fillet with open setback corners is too short for its corner's fill: the fill needs a setback of at least 3.5595 mm",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/every-box-corner-three-edges-r3-curvature-setback-3-5",
+  "also": [],
+  "what": "the three edges at one box corner rounded r3, Corners: Curvature set back 3.5: refused, the setback too short for the corner's certified fill",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "corner": "g2",
+   "edge_names": [
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     20.0,
+     30.0,
+     20.0
+    ],
+    [
+     40.0,
+     15.0,
+     20.0
+    ],
+    [
+     40.0,
+     30.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "3",
+   "setbacks": [
+    {
+     "distance": "3.5",
+     "vertex": [
+      40.0,
+      30.0,
+      20.0
+     ]
+    }
+   ],
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-every-box-corner-three-edges-r3-curvature-setback-3-refused.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "3",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "over 3 mm",
+  "error": "invalid input: the setback must be more than 3 mm at the corner (40.000, 30.000, 20.000): the rounds' contact lines meet 3 mm from it along its edges, and the corner's patch starts past that",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/every-box-corner-three-edges-r3-curvature-setback-3-refused",
+  "also": [],
+  "what": "the three edges at one box corner rounded r3, Corners: Curvature set back exactly 3, the radius: refused, naming the least setback",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "corner": "g2",
+   "edge_names": [
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     20.0,
+     30.0,
+     20.0
+    ],
+    [
+     40.0,
+     15.0,
+     20.0
+    ],
+    [
+     40.0,
+     30.0,
+     10.0
+    ]
+   ],
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "3",
+   "setbacks": [
+    {
+     "distance": "3",
+     "vertex": [
+      40.0,
+      30.0,
+      20.0
+     ]
+    }
+   ],
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-every-fillet-after-fillet-curvature-front-then-side-r3.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet2",
+  "size": "3",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "1.810776 mm",
+  "setback_needed": "",
+  "error": "too large: the G2 fillet is larger than the faces beside its edges allow (a chain of ask 0: the face curves tighter than the offset 3 off it at the edge: an offset below 1.810776425962875 fits); the largest radius that fits is 1.810776 mm (tangent propagation blended the picked edges' tangent chain with them; with it off, tangent_chain: false, only the picked edges are blended)",
+  "scx_row": "",
+  "scx_operation": "trace_too_tight",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/every-fillet-after-fillet-curvature-front-then-side-r3",
+  "also": [],
+  "what": "a box's top front edge rounded curvature-continuous size 3, then the top side edge meeting it at the corner rounded the same way with its tangent chain, which runs on round the first round's end curve: refused, the size 3 has no room there",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+x|F1:+z"
+   ],
+   "edges": [
+    [
+     40.0,
+     15.0,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet2",
+   "overflow": "keep_edges",
+   "radius": "3",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/fillets-every-fillet-after-fillet-curvature-front-then-side-r3-partial-chain.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet2",
+  "size": "3",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "refused: the G2 fillet cannot be built on the faces beside its edge: the rail along the edge rolls on across the boundary edge where the edge continues tangentially into the next edge, which is not asked (trace_continues_tangentially) (a picked edge continues tangentially into the edge at (40.000, 0.906, 19.094), which is not blended with it, and the blend cannot end there: with tangent propagation on, tangent_chain: true, its tangent chain is blended as one)",
+  "scx_row": "",
+  "scx_operation": "trace_continues_tangentially",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "solid_or_refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/every-fillet-after-fillet-curvature-front-then-side-r3-partial-chain",
+  "also": [],
+  "what": "a box's top front edge rounded curvature-continuous size 3, then the top side edge meeting it at the corner rounded the same way alone (Tangent chain off)",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+x|F1:+z"
+   ],
+   "edges": [
+    [
+     40.0,
+     15.0,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet2",
+   "overflow": "keep_edges",
+   "radius": "3",
+   "style": {
+    "type": "curvature"
+   },
+   "tangent_chain": false,
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/ladder-07-fillets-016-corner-three-sequential-r5-r3-r7.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet3",
+  "size": "7",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "invalid input: the edge at (57.000, 40.000, 7.500) is smooth: its faces meet tangentially, so there is nothing to round",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "ladder/07-fillets/016-corner-three-sequential-r5-r3-r7",
+  "also": [],
+  "what": "rounds r5 and r3 on the two top edges at a corner, the r3 with its tangent chain, then a round on the vertical edge under them: the r3 chain has rounded that edge, so the pick is on a smooth seam where faces meet tangentially: refused",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+y|F3:blend(F1:+x|F1:+y)"
+   ],
+   "edges": [
+    [
+     60.0,
+     40.0,
+     8.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet3",
+   "overflow": "keep_edges",
+   "radius": "7",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/ladder-07-fillets-018-corner-three-sequential-r5-r3-r2.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet3",
+  "size": "2",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "invalid input: the edge at (57.000, 40.000, 7.500) is smooth: its faces meet tangentially, so there is nothing to round",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "ladder/07-fillets/018-corner-three-sequential-r5-r3-r2",
+  "also": [],
+  "what": "rounds r5 and r3 on the two top edges at a corner, the r3 with its tangent chain, then a round on the vertical edge under them: the r3 chain has rounded that edge, so the pick is on a smooth seam where faces meet tangentially: refused",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+y|F3:blend(F1:+x|F1:+y)"
+   ],
+   "edges": [
+    [
+     60.0,
+     40.0,
+     8.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet3",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "geometry/ladder-07-fillets-020-corner-three-sequential-r5-r3-r7-partial-chain.sc",
+  "label": "geometry",
+  "kind": "fillet",
+  "feature": "Fillet3",
+  "size": "7",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "too large: the fillet is larger than the faces beside its edges allow (a chain of ask 0: the face curves tighter than the offset 7 off it at the edge; no size shown to build is named: the geometry limits the radius to 5 mm, and a smaller size may still fail) (tangent propagation blended the picked edges' tangent chain with them; with it off, tangent_chain: false, only the picked edges are blended)",
+  "scx_row": "",
+  "scx_operation": "trace_too_tight",
+  "scx_class": "refusal",
+  "scx_kind": 1,
+  "expected": "refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "ladder/07-fillets/020-corner-three-sequential-r5-r3-r7-partial-chain",
+  "also": [],
+  "what": "rounds r5 and r3 on the two top edges at a corner, the r3 on its edge alone (Tangent chain off, so it ends where the edge runs on into the r5 round's end arc), then r7 on the vertical edge under them: refused, the r7 cannot exist",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     40.0,
+     8.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet3",
+   "overflow": "keep_edges",
+   "radius": "7",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/curvature-rounds-arc-and-chord-135-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Rim",
+  "size": "1",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the G2 fillet (blend_mitre): the mitre of two nets at the vertex is not traced: a region of size 0.00000997496338328574 at (-7.07106781163523, 7.071067812421337, 18.99707438390542) is neither proved apart nor loop-free",
+  "scx_row": "",
+  "scx_operation": "blend_mitre",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "curvature-rounds-arc-and-chord-135-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F2:side:a1|F2:top",
+    "F2:side:l1|F2:top"
+   ],
+   "edges": [
+    [
+     3.8268343236508984,
+     9.238795325112868,
+     20.0
+    ],
+    [
+     1.4644660940672627,
+     3.5355339059327378,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Rim",
+   "overflow": "keep_edges",
+   "radius": "1",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/curvature-rounds-arc-and-chord-90-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Rim",
+  "size": "0.5",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the G2 fillet (blend_mitre): the mitre of two nets at the vertex is not traced: a region of size 0.000007502697865646724 at (0.0000000000000032146643388342577, 10, 19.499936226410682) is neither proved apart nor loop-free",
+  "scx_row": "",
+  "scx_operation": "blend_mitre",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "curvature-rounds-arc-and-chord-90-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F2:side:a1|F2:top",
+    "F2:side:l1|F2:top"
+   ],
+   "edges": [
+    [
+     7.0710678118654755,
+     7.071067811865475,
+     20.0
+    ],
+    [
+     5.0,
+     5.0,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Rim",
+   "overflow": "keep_edges",
+   "radius": "0.5",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/curvature-rounds-arc-and-chord-refused-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Rim",
+  "size": "2",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the G2 fillet (blend_mitre): the mitre of two nets at the vertex is not traced: a region of size 0.000009985675088586277 at (-7.071067811794122, 7.071067812037736, 17.996330641148656) is neither proved apart nor loop-free",
+  "scx_row": "",
+  "scx_operation": "blend_mitre",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "curvature-rounds-arc-and-chord-refused-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F2:side:a1|F2:top",
+    "F2:side:l1|F2:top"
+   ],
+   "edges": [
+    [
+     3.8268343236508984,
+     9.238795325112868,
+     20.0
+    ],
+    [
+     1.4644660940672627,
+     3.5355339059327378,
+     20.0
+    ]
+   ],
+   "id": 3,
+   "name": "Rim",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/drafted-tray-chamfer-round-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Top",
+  "size": "1",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_via_setback): the corner at the vertex is a mitre turn, for the vertex blend: a round is not between two planes along a line, a hole the fill does not take yet (tangent propagation blended the picked edges' tangent chain with them; with it off, tangent_chain: false, only the picked edges are blended)",
+  "scx_row": "BL14g",
+  "scx_operation": "blend_via_setback",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "drafted-tray-chamfer-round-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F2:side:l1|F4:blend(F2:side:l1|F2:start)"
+   ],
+   "edges": [
+    [
+     0.0,
+     -35.0,
+     3.0
+    ]
+   ],
+   "id": 5,
+   "name": "Top",
+   "overflow": "keep_edges",
+   "radius": "1",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-1207-fillet-bar-top-edge-after-boss-arc-round-partial-chain.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet2",
+  "size": "2",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (trace_stalled): a chain of ask 0: along the edge the march stalls at t = 0.12449899597994676: its step has shrunk to 0.0000000000001495814203679951 and the leg takes too many spans (a picked edge continues tangentially into the edge at (14.260, -15.000, 10.483), which is not blended with it, and the blend cannot end there: with tangent propagation on, tangent_chain: true, its tangent chain is blended as one)",
+  "scx_row": "",
+  "scx_operation": "trace_stalled",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "solid_or_refused",
+  "should_build": "",
+  "source": "recipe",
+  "case": "fillets/1207-fillet-bar-top-edge-after-boss-arc-round-partial-chain",
+  "also": [],
+  "what": "after the boss's partial base arc is rounded r2, the bar's top edge that runs into the round rounded r2 without its tangent chain",
+  "issues": [
+   "tangency-labs/solidcraft#1207"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+z|F1:-y"
+   ],
+   "edges": [
+    [
+     60.0,
+     -15.0,
+     10.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet2",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "tangent_chain": false,
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-29970-cone-rim-bore-d24-4-foot-then-top.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet2",
+  "size": "3.0",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_ring): the face is left a ring of no width between two closed edges",
+  "scx_row": "",
+  "scx_operation": "blend_ring",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/29970-cone-rim-bore-d24-4-foot-then-top",
+  "also": [],
+  "what": "Cone rim r3 round on a diameter-24.4 bore, foot-then-top; cone_rim_round_lands_on_bore_rim.",
+  "issues": [
+   "tangency-labs/solidcraft#29970"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "body": "A",
+   "edge_names": [
+    "F2:side|F2:top"
+   ],
+   "edges": [
+    [
+     8.76,
+     11.68,
+     32.0
+    ]
+   ],
+   "id": 5,
+   "name": "Fillet2",
+   "overflow": "keep_edges",
+   "radius": "3.0",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-29970-cone-rim-bore-d24-4-top-then-foot.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "3.0",
+  "size2": "",
+  "edges": 1,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_ring): the face is left a ring of no width between two closed edges",
+  "scx_row": "",
+  "scx_operation": "blend_ring",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/29970-cone-rim-bore-d24-4-top-then-foot",
+  "also": [
+   "fillets/29970-cone-rim-bore-d24-4-top-only"
+  ],
+  "what": "Cone rim r3 round on a diameter-24.4 bore, top-then-foot; cone_rim_round_lands_on_bore_rim.",
+  "issues": [
+   "tangency-labs/solidcraft#29970"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "body": "A",
+   "edge_names": [
+    "F2:side|F2:top"
+   ],
+   "edges": [
+    [
+     8.76,
+     11.68,
+     32.0
+    ]
+   ],
+   "id": 4,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "3.0",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-9-fillet-corner-curvature-with-reduce-fit.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "a G2 corner is built for a constant-radius fillet (type: constant, fit: exact) only",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/9-fillet-corner-curvature-with-reduce-fit",
+  "also": [],
+  "what": "three r2 rounds at a box corner, curvature (g2) corner, fit reduce (the radius fits)",
+  "issues": [
+   "tangency-labs/solidcraft#9"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "corner": "g2",
+   "edge_names": [
+    "F1:+x|F1:+z",
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     20.0,
+     20.0
+    ],
+    [
+     30.0,
+     40.0,
+     20.0
+    ],
+    [
+     60.0,
+     40.0,
+     10.0
+    ]
+   ],
+   "fit": "reduce",
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-9-fillet-corner-curvature-with-taper-fit.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "a G2 corner is built for a constant-radius fillet (type: constant, fit: exact) only",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/9-fillet-corner-curvature-with-taper-fit",
+  "also": [],
+  "what": "three r2 rounds at a box corner, curvature (g2) corner, fit taper (the radius fits)",
+  "issues": [
+   "tangency-labs/solidcraft#9"
+  ],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "corner": "g2",
+   "edge_names": [
+    "F1:+x|F1:+z",
+    "F1:+y|F1:+z",
+    "F1:+x|F1:+y"
+   ],
+   "edges": [
+    [
+     60.0,
+     20.0,
+     20.0
+    ],
+    [
+     30.0,
+     40.0,
+     20.0
+    ],
+    [
+     60.0,
+     40.0,
+     10.0
+    ]
+   ],
+   "fit": "taper",
+   "id": 2,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-cov-fillet-g2-corner-beside-a-cylinder.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet with open setback corners (blend_via_setback): the corner at the vertex is a ball corner of equal rounds, for the vertex blend: a round's section is not a circle, a hole the fill does not take yet",
+  "scx_row": "BL14g",
+  "scx_operation": "blend_via_setback",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/cov-fillet-g2-corner-beside-a-cylinder",
+  "also": [],
+  "what": "the corner of a half cylinder's top (the top's arc, its straight edge and the upright seam where the flat face meets the cylinder) filleted 2 as a curvature-continuous (G2) fillet",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F2:side:a1|F2:top",
+    "F2:side:l1|F2:top",
+    "F2:side:a1|F2:side:l1~2"
+   ],
+   "edges": [
+    [
+     7.0710678118654755,
+     7.0710678118654755,
+     10.0
+    ],
+    [
+     0.0,
+     0.0,
+     10.0
+    ],
+    [
+     10.0,
+     0.0,
+     5.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-cov-fillet-g2-mixed-corner.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "2",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "invalid input: cannot patch the loop: a hole of 9 edges: patch: unsupported: patch_match_short",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/cov-fillet-g2-mixed-corner",
+  "also": [],
+  "what": "a step's corner (the concave step edge, the lower box's convex front top edge, the upper box's convex upright edge) filleted 2 as a curvature-continuous (G2) fillet",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F1:+z|F2:+x",
+    "F1:+z|F1:-y",
+    "F1:-y|F2:+x"
+   ],
+   "edges": [
+    [
+     15.0,
+     10.0,
+     10.0
+    ],
+    [
+     22.5,
+     0.0,
+     10.0
+    ],
+    [
+     15.0,
+     0.0,
+     15.0
+    ]
+   ],
+   "id": 3,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "2",
+   "style": {
+    "type": "curvature"
+   },
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-report-fillet-concave-arc-and-front-top-edge-together-r5-solver-residues.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "5",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_rails_cross): the blends of two edges leave the vertex along one tangent, one convex and one concave: their rails cross before the corner, which is not built (research 80, BL35j) (failing edge: pick #2/2 at (21.070, 0.058, 10.000))",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/report-fillet-concave-arc-and-front-top-edge-together-r5-solver-residues",
+  "also": [],
+  "what": "as report-fillet-concave-arc-and-front-top-edge-together-solver-residues, at r5: the corner patch stands out of the bar's front face (known limit past r4); reported from the app (2026-10-30, test-peg part)",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F2:side:a1|F2:top",
+    "F2:side:l1|F2:top"
+   ],
+   "edges": [
+    [
+     33.65,
+     8.058,
+     10.0
+    ],
+    [
+     21.07,
+     0.0579,
+     10.0
+    ]
+   ],
+   "id": 5,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "5",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-report-fillet-concave-arc-and-front-top-edge-together-r7-solver-residues.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "7",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_rails_cross): the blends of two edges leave the vertex along one tangent, one convex and one concave: their rails cross before the corner, which is not built (research 80, BL35j) (failing edge: pick #2/2 at (21.070, 0.058, 10.000))",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/report-fillet-concave-arc-and-front-top-edge-together-r7-solver-residues",
+  "also": [],
+  "what": "as report-fillet-concave-arc-and-front-top-edge-together-solver-residues, at r7: the corner patch stands out of the bar's front face (known limit past r4); reported from the app (2026-10-30, test-peg part)",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F2:side:a1|F2:top",
+    "F2:side:l1|F2:top"
+   ],
+   "edges": [
+    [
+     33.65,
+     8.058,
+     10.0
+    ],
+    [
+     21.07,
+     0.0579,
+     10.0
+    ]
+   ],
+   "id": 5,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "7",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/fillets-report-peg-front-and-concave-rounds-together-r5.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "5",
+  "size2": "",
+  "edges": 2,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_rails_cross): the blends of two edges leave the vertex along one tangent, one convex and one concave: their rails cross before the corner, which is not built (research 80, BL35j) (failing edge: pick #1/2 at (20.000, 0.000, 10.000))",
+  "scx_row": "",
+  "scx_operation": "",
+  "scx_class": "",
+  "scx_kind": "",
+  "expected": "solid",
+  "should_build": "yes",
+  "source": "recipe",
+  "case": "fillets/report-peg-front-and-concave-rounds-together-r5",
+  "also": [],
+  "what": "the peg's front top edge (convex) and the concave arc where its top meets the cylinder, rounded r5 together: the two edges are tangent where they meet, at the point where the front face runs tangent into the cylinder, and the corner patch there stood out of the front face; reported from the app (2026-10-30, test-peg part)",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "built",
+  "spec": {
+   "edge_names": [
+    "F2:side:l1|F2:top",
+    "F2:side:a1|F2:top"
+   ],
+   "edges": [
+    [
+     20.0,
+     0.0,
+     10.0
+    ],
+    [
+     32.0,
+     8.0,
+     10.0
+    ]
+   ],
+   "id": 5,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "5",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/pocket-corners-refused-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Corners",
+  "size": "R",
+  "size2": "",
+  "edges": 4,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_end_faces): the round ending on two end faces at the vertex is not built: chain 0's faces: the end faces' shared edge does not cross the round along the edge at one point (a picked edge continues tangentially into the edge at (7.414, 7.414, 19.414), which is not blended with it, and the blend cannot end there: with tangent propagation on, tangent_chain: true, its tangent chain is blended as one)",
+  "scx_row": "BL14h",
+  "scx_operation": "blend_end_faces",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "pocket-corners-refused-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F2:-x|F2:-y",
+    "F2:+x|F2:-y",
+    "F2:+x|F2:+y",
+    "F2:+y|F2:-x"
+   ],
+   "edges": [
+    [
+     8.0,
+     8.0,
+     14.0
+    ],
+    [
+     32.0,
+     8.0,
+     14.0
+    ],
+    [
+     32.0,
+     22.0,
+     14.0
+    ],
+    [
+     8.0,
+     22.0,
+     14.0
+    ]
+   ],
+   "id": 5,
+   "name": "Corners",
+   "overflow": "keep_edges",
+   "radius": "R",
+   "tangent_chain": false,
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/reduced-tunnel-round-0.7-offset-top-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "0.7",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_via_setback): the corner at the vertex is a mitre turn, for the vertex blend: a round is not between two planes along a line, a hole the fill does not take yet (failing edge: pick #1/3 at (-0.052, 0.000, 0.600))",
+  "scx_row": "BL14g",
+  "scx_operation": "blend_via_setback",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "reduced-tunnel-round-0.7-offset-top-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F4:side:l1|F8:side:l1",
+    "F6:side:a1|F8:side:l1",
+    "F4:side:a1|F8:side:l1"
+   ],
+   "edges": [
+    [
+     -0.05240777928304121,
+     0.0,
+     0.6
+    ],
+    [
+     -0.026203889641520605,
+     -0.5,
+     2.8583123951777
+    ],
+    [
+     0.015722333784912366,
+     -1.3,
+     3.6754712056228502
+    ]
+   ],
+   "fit": "reduce",
+   "id": 9,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "0.7",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/reduced-tunnel-round-offset-top-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Fillet1",
+  "size": "0.3",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_via_setback): the corner at the vertex is a mitre turn, for the vertex blend: a round is not between two planes along a line, a hole the fill does not take yet (failing edge: pick #1/3 at (-0.052, 0.000, 0.600))",
+  "scx_row": "BL14g",
+  "scx_operation": "blend_via_setback",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "reduced-tunnel-round-offset-top-0.69.0",
+  "also": [
+   "reduced-tunnel-round-shell-wall-0.69.0",
+   "reduced-tunnel-round-offset-bottom-0.69.0",
+   "reduced-tunnel-round-offset-side-0.69.0"
+  ],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F4:side:l1|F8:side:l1",
+    "F6:side:a1|F8:side:l1",
+    "F4:side:a1|F8:side:l1"
+   ],
+   "edges": [
+    [
+     -0.05240777928304121,
+     0.0,
+     0.6
+    ],
+    [
+     -0.026203889641520605,
+     -0.5,
+     2.8583123951777
+    ],
+    [
+     0.015722333784912366,
+     -1.3,
+     3.6754712056228502
+    ]
+   ],
+   "fit": "reduce",
+   "id": 9,
+   "name": "Fillet1",
+   "overflow": "keep_edges",
+   "radius": "0.3",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/ski-holder-slot-rounds-refused-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Slot rounds",
+  "size": "0.1",
+  "size2": "",
+  "edges": 0,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_rails_cross): the blends of two edges leave the vertex along one tangent, one convex and one concave: their rails cross before the corner, which is not built (research 80, BL35j); rolling one round over the other was tried first: the round ending on two end faces at the vertex is not built: chain 0's faces: the round along the edge has no closed-form cut by the end face: row BL7n's intersector",
+  "scx_row": "",
+  "scx_operation": "blend_rails_cross",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "ski-holder-slot-rounds-refused-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "body": "ski_holder",
+   "component": 1,
+   "edges": [],
+   "face_names": [
+    "F3:face:139"
+   ],
+   "faces": [
+    [
+     -7.848227741091954,
+     -30.420998775057082,
+     14.28437237834142
+    ]
+   ],
+   "id": 4,
+   "name": "Slot rounds",
+   "overflow": "keep_edges",
+   "radius": "0.1",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ },
+ {
+  "file": "unsupported/tunnel-rim-round-0.69.0.sc",
+  "label": "unsupported",
+  "kind": "fillet",
+  "feature": "Rim round",
+  "size": "0.3",
+  "size2": "",
+  "edges": 3,
+  "largest_that_fits": "",
+  "setback_needed": "",
+  "error": "unported (scx ScxRefuses): scx refuses the fillet (blend_via_setback): the corner at the vertex is a mitre turn, for the vertex blend: a round is not between two planes along a line, a hole the fill does not take yet (failing edge: pick #1/3 at (-0.052, 0.000, 0.600))",
+  "scx_row": "BL14g",
+  "scx_operation": "blend_via_setback",
+  "scx_class": "port_failure",
+  "scx_kind": 2,
+  "expected": "",
+  "should_build": "",
+  "source": "fixture",
+  "case": "tunnel-rim-round-0.69.0",
+  "also": [],
+  "what": "",
+  "issues": [],
+  "other_failures": [],
+  "refused_blends_left_out_before": 0,
+  "rest_of_recipe": "",
+  "spec": {
+   "edge_names": [
+    "F4:side:l1|F8:side:l1",
+    "F6:side:a1|F8:side:l1",
+    "F4:side:a1|F8:side:l1"
+   ],
+   "edges": [
+    [
+     -0.05240777928304121,
+     0.0,
+     0.6
+    ],
+    [
+     -0.026203889641520605,
+     -0.5,
+     2.8583123951777
+    ],
+    [
+     0.015722333784912366,
+     -1.3,
+     3.6754712056228502
+    ]
+   ],
+   "id": 9,
+   "name": "Rim round",
+   "overflow": "keep_edges",
+   "radius": "0.3",
+   "turn": "auto",
+   "type": "fillet"
+  },
+  "build": {
+   "app": "0.69.0",
+   "build": "c89d3e60fbb13c3b14aa022ebbf3b6d4b8a6802c/x86_64-linux",
+   "kernel": "scx"
+  }
+ }
+]

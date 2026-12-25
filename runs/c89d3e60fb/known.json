@@ -1,0 +1,15 @@
+{
+ "pin-on-low-step at 0.5 mm": {
+  "status": "builds",
+  "volume": 4019.9435,
+  "true_volume": 4020.0391,
+  "wrong": true
+ },
+ "round-both-pieces at 1.7609 mm": {
+  "status": "builds",
+  "volume": 35924.75037,
+  "faces": 8,
+  "wrong_body_volume": 35924.75037,
+  "wrong": true
+ }
+}

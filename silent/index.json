@@ -1,0 +1,38 @@
+[
+ {
+  "file": "concave-square-loft-bot-0.2-sag-4.sc",
+  "size_parameter": "bot",
+  "size_mm": 0.2,
+  "volume_mm3": 6703.553148548059,
+  "crossing_point": [
+   -11.023563310434781,
+   -11.023563310434781,
+   0.14080577850736925
+  ],
+  "lab_finding": "FacesCross"
+ },
+ {
+  "file": "concave-square-loft-bot-0.4-sag-4.sc",
+  "size_parameter": "bot",
+  "size_mm": 0.4,
+  "volume_mm3": 6702.723440394845,
+  "crossing_point": [
+   -12.026298858489927,
+   -12.026298858489927,
+   0.2836994530642914
+  ],
+  "lab_finding": "FacesCross"
+ },
+ {
+  "file": "concave-square-loft-bot-0.8-sag-4.sc",
+  "size_parameter": "bot",
+  "size_mm": 0.8,
+  "volume_mm3": 6699.164169352612,
+  "crossing_point": [
+   -13.967132712126299,
+   -13.967132712126304,
+   0.5764881678155691
+  ],
+  "lab_finding": "FacesCross"
+ }
+]

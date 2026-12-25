@@ -1,0 +1,1330 @@
+{
+ "concave-square-loft-side-0.05-on-0.0-4.0-trace-folds.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.06-on-0.0-4.0-blend-unrolled.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.09375-off-1.0-4.0-trace-rail.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.09375-off-0.0-4.0-trace-rail.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.1-off-0.0-4.0-trace-folds.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.1-off-1.0-4.0-trace-folds.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.12-off-1.0-4.0-blend-unrolled.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.12-off-0.0-4.0-blend-unrolled.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.15-on-0.0-3.5.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.16-off-0.0-3.5.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 1,
+  "example": 1.0,
+  "vmin": 6358.26019693726,
+  "vmax": 6358.26019693726
+ },
+ "concave-square-loft-side-0.17-on-0.0-3.5.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.8-off-0.0-3.0.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-0.8-off-1.0-3.0.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-1.4-off-1.0-2.0.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 1,
+  "example": 0.0,
+  "vmin": 5220.190982376884,
+  "vmax": 5220.190982376884
+ },
+ "concave-square-loft-side-1.4-off-2.0-2.0.sc": {
+  "free": "start",
+  "at": 2.0,
+  "n": 1,
+  "example": 0.0,
+  "vmin": 5220.190982376884,
+  "vmax": 5220.190982376884
+ },
+ "concave-square-loft-side-1.4-off-3.0-2.0.sc": {
+  "free": "start",
+  "at": 3.0,
+  "n": 1,
+  "example": 0.0,
+  "vmin": 5220.190982376884,
+  "vmax": 5220.190982376884
+ },
+ "concave-square-loft-side-1.8-off-3.0-2.0.sc": {
+  "free": "start",
+  "at": 3.0,
+  "n": 2,
+  "example": 1.0,
+  "vmin": 5187.324983870877,
+  "vmax": 5187.324983870879
+ },
+ "concave-square-loft-side-2-off-2.0-2.0.sc": {
+  "free": "start",
+  "at": 2.0,
+  "n": 2,
+  "example": 3.0,
+  "vmin": 5168.781107739738,
+  "vmax": 5168.781107739739
+ },
+ "concave-square-loft-side-2-off-1.0-2.0.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 2,
+  "example": 0.0,
+  "vmin": 5168.781107739738,
+  "vmax": 5168.781107739739
+ },
+ "concave-square-loft-side-2.2-off-0.0-2.0.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-2.2-off-3.0-2.0.sc": {
+  "free": "start",
+  "at": 3.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-2.7-off-0.0-1.0.sc": {
+  "free": "start",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "concave-square-loft-side-2.7-off-1.0-1.0.sc": {
+  "free": "start",
+  "at": 1.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-b-2-2.0-20.0.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-b-2-2.0-10.0.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-b-16-16.0-20.0.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-b-16.5-20.0-20.0-blend-finish.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-b-17-20.0-20.0-blend-loop.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-b-18-20.0-20.0-blend-rib.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-2-10.0-2.0-90.0.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-2-20.0-2.0-90.0.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-2-5.0-2.0-8.34.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-2-20.0-2.0-8.34.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-2-5.0-2.0-90.0.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-2-10.0-2.0-8.34.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-18-20.0-2.0-90.0-too-large.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-18-20.0-2.0-8.34-too-large.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-20.0078-20.0-2.0-90.0-blend-unrolled.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-20.0078-20.0-2.0-8.34-blend-unrolled.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-20-20.0-20.0-90.0-blend-trim.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-20-20.0-20.0-8.34-blend-past-face.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-20.0078-20.0-20.0-8.34-blend-unrolled.sc": {
+  "free": "at",
+  "at": -8.34,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "disc-rim-overflow-r-20.0078-20.0-20.0-90.0-blend-unrolled.sc": {
+  "free": "at",
+  "at": 90.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "post-cross-cut-seam-r-0.7-ring-chamfer-55.87.sc": {
+  "free": "seam",
+  "at": 55.87,
+  "n": 19,
+  "example": 54.87,
+  "vmin": 4294.045812476329,
+  "vmax": 4294.045836238962
+ },
+ "post-cross-cut-seam-r-0.9-ring-chamfer-232.87.sc": {
+  "free": "seam",
+  "at": 232.87,
+  "n": 17,
+  "example": 236.87,
+  "vmin": 4284.08396405407,
+  "vmax": 4284.083998460927
+ },
+ "post-cross-cut-seam-r-1-ring-chamfer-57.87.sc": {
+  "free": "seam",
+  "at": 57.87,
+  "n": 17,
+  "example": 54.87,
+  "vmin": 4278.112297048439,
+  "vmax": 4278.112329418748
+ },
+ "post-cross-cut-seam-r-1.3-ring-chamfer-229.87.sc": {
+  "free": "seam",
+  "at": 229.87,
+  "n": 15,
+  "example": 224.87,
+  "vmin": 4256.077753522551,
+  "vmax": 4256.077778371041
+ },
+ "post-cross-cut-seam-r-1.3-ring-chamfer-59.87.sc": {
+  "free": "seam",
+  "at": 59.87,
+  "n": 15,
+  "example": 63.87,
+  "vmin": 4256.077753522551,
+  "vmax": 4256.077778371041
+ },
+ "post-cross-cut-seam-r-1.6-ring-chamfer-61.87.sc": {
+  "free": "seam",
+  "at": 61.87,
+  "n": 12,
+  "example": 57.87,
+  "vmin": 4227.516285906213,
+  "vmax": 4227.516322370166
+ },
+ "post-cross-cut-seam-r-1.7-ring-chamfer-226.87.sc": {
+  "free": "seam",
+  "at": 226.87,
+  "n": 10,
+  "example": 220.87,
+  "vmin": 4216.451120847582,
+  "vmax": 4216.451202144623
+ },
+ "post-cross-cut-seam-r-1.4-ring-round-59.87-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 59.87,
+  "n": 73,
+  "example": 64.25,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-r-1.5-ring-round-61.87-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 61.87,
+  "n": 13,
+  "example": 65.87,
+  "vmin": 4265.697746932544,
+  "vmax": 4265.697762938851
+ },
+ "post-cross-cut-seam-r-1.6-ring-round-55.87-body-ody.sc": {
+  "free": "seam",
+  "at": 55.87,
+  "n": 13,
+  "example": 54.87,
+  "vmin": 4260.032228773628,
+  "vmax": 4260.032282495336
+ },
+ "post-cross-cut-seam-r-2.1-ring-round-57.87.sc": {
+  "free": "seam",
+  "at": 57.87,
+  "n": 10,
+  "example": 54.87,
+  "vmin": 4226.537475927569,
+  "vmax": 4226.537489711546
+ },
+ "post-cross-cut-seam-r-2.1-ring-round-55.87-blend-trim.sc": {
+  "free": "seam",
+  "at": 55.87,
+  "n": 10,
+  "example": 54.87,
+  "vmin": 4226.537475927569,
+  "vmax": 4226.537489711546
+ },
+ "post-cross-cut-seam-r-2.2-ring-round-59.87-blend-trim.sc": {
+  "free": "seam",
+  "at": 59.87,
+  "n": 10,
+  "example": 54.87,
+  "vmin": 4218.757169395227,
+  "vmax": 4218.757182488379
+ },
+ "post-cross-cut-seam-r-2.3-ring-round-61.87-blend-trim.sc": {
+  "free": "seam",
+  "at": 61.87,
+  "n": 10,
+  "example": 66.87,
+  "vmin": 4210.593122722787,
+  "vmax": 4210.59313832552
+ },
+ "post-cross-cut-seam-r-1.7-ring-round-63.87-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 63.87,
+  "n": 12,
+  "example": 66.87,
+  "vmin": 4254.028950497201,
+  "vmax": 4254.029006354925
+ },
+ "post-cross-cut-seam-r-1.8-ring-chamfer-63.87.sc": {
+  "free": "seam",
+  "at": 63.87,
+  "n": 9,
+  "example": 68.87,
+  "vmin": 4204.572925871054,
+  "vmax": 4204.573016762144
+ },
+ "post-cross-cut-seam-r-2.5-ring-round-63.87-blend-trim.sc": {
+  "free": "seam",
+  "at": 63.87,
+  "n": 10,
+  "example": 66.87,
+  "vmin": 4193.057437284417,
+  "vmax": 4193.05744091608
+ },
+ "post-cross-cut-seam-r-1.8-ring-round-64.87-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 64.87,
+  "n": 12,
+  "example": 66.87,
+  "vmin": 4247.683908408645,
+  "vmax": 4247.68394850417
+ },
+ "post-cross-cut-seam-r-1.9-ring-chamfer-64.87.sc": {
+  "free": "seam",
+  "at": 64.87,
+  "n": 10,
+  "example": 68.87,
+  "vmin": 4191.85354416367,
+  "vmax": 4191.853629333348
+ },
+ "post-cross-cut-seam-r-1.9-ring-chamfer-224.87.sc": {
+  "free": "seam",
+  "at": 224.87,
+  "n": 10,
+  "example": 220.87,
+  "vmin": 4191.85354416367,
+  "vmax": 4191.853629333348
+ },
+ "post-cross-cut-seam-r-2.5-ring-round-64.87-blend-trim.sc": {
+  "free": "seam",
+  "at": 64.87,
+  "n": 10,
+  "example": 66.87,
+  "vmin": 4193.057437284417,
+  "vmax": 4193.05744091608
+ },
+ "post-cross-cut-seam-r-1.8-ring-chamfer-55.87.sc": {
+  "free": "seam",
+  "at": 55.87,
+  "n": 9,
+  "example": 54.87,
+  "vmin": 4204.572925871054,
+  "vmax": 4204.573016762144
+ },
+ "post-cross-cut-seam-r-1.9-ring-round-65.87-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 65.87,
+  "n": 12,
+  "example": 66.87,
+  "vmin": 4240.991749802214,
+  "vmax": 4240.991771785815
+ },
+ "post-cross-cut-seam-r-2-ring-chamfer-65.87.sc": {
+  "free": "seam",
+  "at": 65.87,
+  "n": 69,
+  "example": 69.375,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-r-2-ring-chamfer-223.87.sc": {
+  "free": "seam",
+  "at": 223.87,
+  "n": 69,
+  "example": 220.375,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-r-2.6-ring-round-65.87-blend-trim.sc": {
+  "free": "seam",
+  "at": 65.87,
+  "n": 10,
+  "example": 66.87,
+  "vmin": 4183.65214442951,
+  "vmax": 4183.652148834441
+ },
+ "post-cross-cut-seam-r-2.2-ring-chamfer-66.87.sc": {
+  "free": "seam",
+  "at": 66.87,
+  "n": 11,
+  "example": 61.87,
+  "vmin": 4148.322489302749,
+  "vmax": 4148.3225885640995
+ },
+ "post-cross-cut-seam-r-1.9-ring-chamfer-57.87.sc": {
+  "free": "seam",
+  "at": 57.87,
+  "n": 10,
+  "example": 59.87,
+  "vmin": 4191.85354416367,
+  "vmax": 4191.853629333348
+ },
+ "post-cross-cut-seam-r-2.4-ring-chamfer-68.87.sc": {
+  "free": "seam",
+  "at": 68.87,
+  "n": 14,
+  "example": 64.87,
+  "vmin": 4114.437462210881,
+  "vmax": 4114.437561503316
+ },
+ "post-cross-cut-seam-r-2.4-ring-chamfer-220.87.sc": {
+  "free": "seam",
+  "at": 220.87,
+  "n": 14,
+  "example": 224.87,
+  "vmin": 4114.437462210881,
+  "vmax": 4114.437561503316
+ },
+ "post-cross-cut-seam-rc-10.5-round-2.0-6.0.sc": {
+  "free": "seam",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "post-cross-cut-seam-seam-47.5-ring-round-0.5-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 47.5,
+  "n": 94,
+  "example": 47.125,
+  "vmin": 4303.765997415564,
+  "vmax": 4303.766008254105
+ },
+ "post-cross-cut-seam-seam-47.75-ring-chamfer-0.5-blend-corner.sc": {
+  "free": "seam",
+  "at": 47.75,
+  "n": 92,
+  "example": 47.125,
+  "vmin": 4301.434843931661,
+  "vmax": 4301.434860198061
+ },
+ "post-cross-cut-seam-seam-48-ring-round-2.0-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 48,
+  "n": 67,
+  "example": 47.125,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-48-ring-chamfer-0.5-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 48,
+  "n": 92,
+  "example": 48.5,
+  "vmin": 4301.434843931661,
+  "vmax": 4301.434860198061
+ },
+ "post-cross-cut-seam-seam-48-ring-round-1.4-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 48,
+  "n": 73,
+  "example": 47.125,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-48-ring-round-0.5-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 48,
+  "n": 94,
+  "example": 47.125,
+  "vmin": 4303.765997415564,
+  "vmax": 4303.766008254105
+ },
+ "post-cross-cut-seam-seam-48.5-ring-chamfer-1.4-blend-corner.sc": {
+  "free": "seam",
+  "at": 48.5,
+  "n": 75,
+  "example": 47.125,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-49-ring-round-0.5-blend-mitre.sc": {
+  "free": "seam",
+  "at": 49,
+  "n": 94,
+  "example": 49.3125,
+  "vmin": 4303.765997415564,
+  "vmax": 4303.766008254105
+ },
+ "post-cross-cut-seam-seam-49-ring-chamfer-2.0-blend-corner.sc": {
+  "free": "seam",
+  "at": 49,
+  "n": 69,
+  "example": 47.125,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-49-ring-round-1.4-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 49,
+  "n": 73,
+  "example": 47.125,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-49-ring-round-2.8-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 49,
+  "n": 64,
+  "example": 47.125,
+  "vmin": 4163.463462384896,
+  "vmax": 4163.463562351869
+ },
+ "post-cross-cut-seam-seam-49.5-ring-round-2.0-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 49.5,
+  "n": 67,
+  "example": 47.125,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-50-ring-chamfer-1.4-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 50,
+  "n": 75,
+  "example": 50.6875,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-50-ring-chamfer-2.8-blend-corner.sc": {
+  "free": "seam",
+  "at": 50,
+  "n": 215,
+  "example": 47.125,
+  "vmin": 4033.196893835358,
+  "vmax": 4033.1970118816585
+ },
+ "post-cross-cut-seam-seam-51-ring-round-2.0-blend-mitre.sc": {
+  "free": "seam",
+  "at": 51,
+  "n": 67,
+  "example": 53.0625,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-51-ring-chamfer-2.0-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 51,
+  "n": 69,
+  "example": 51.87,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-51-ring-round-1.4-blend-mitre.sc": {
+  "free": "seam",
+  "at": 51,
+  "n": 73,
+  "example": 51.9375,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-52-ring-round-2.8-blend-mitre.sc": {
+  "free": "seam",
+  "at": 52,
+  "n": 64,
+  "example": 54.0625,
+  "vmin": 4163.463462384896,
+  "vmax": 4163.463562351869
+ },
+ "post-cross-cut-seam-seam-52-ring-chamfer-2.8-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 52,
+  "n": 215,
+  "example": 53.1875,
+  "vmin": 4033.196893835358,
+  "vmax": 4033.1970118816585
+ },
+ "post-cross-cut-seam-seam-57-chamfer-0.5.sc": {
+  "free": "seam",
+  "at": 57,
+  "n": 126,
+  "example": 57.9375,
+  "vmin": 4372.012027258098,
+  "vmax": 4372.012028745098
+ },
+ "post-cross-cut-seam-seam-57-chamfer-1.0.sc": {
+  "free": "seam",
+  "at": 57,
+  "n": 123,
+  "example": 54.75,
+  "vmin": 4348.689491723153,
+  "vmax": 4348.689497965785
+ },
+ "post-cross-cut-seam-seam-55-ring-round-1.4-body-ody.sc": {
+  "free": "seam",
+  "at": 55,
+  "n": 73,
+  "example": 54.87,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-55-ring-chamfer-1.4.sc": {
+  "free": "seam",
+  "at": 55,
+  "n": 75,
+  "example": 54.87,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-56-ring-chamfer-0.5.sc": {
+  "free": "seam",
+  "at": 56,
+  "n": 92,
+  "example": 54.87,
+  "vmin": 4301.434843931661,
+  "vmax": 4301.434860198061
+ },
+ "post-cross-cut-seam-seam-57-ring-round-1.4-blend-trim.sc": {
+  "free": "seam",
+  "at": 57,
+  "n": 73,
+  "example": 54.87,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-60-ring-round-2.0-blend-trim.sc": {
+  "free": "seam",
+  "at": 60,
+  "n": 67,
+  "example": 54.87,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-61-ring-round-2.8.sc": {
+  "free": "seam",
+  "at": 61,
+  "n": 64,
+  "example": 66.375,
+  "vmin": 4163.463462384896,
+  "vmax": 4163.463562351869
+ },
+ "post-cross-cut-seam-seam-62-ring-round-1.4-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 62,
+  "n": 73,
+  "example": 64.25,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-65-ring-round-2.0-blend-seam-crossed.sc": {
+  "free": "seam",
+  "at": 65,
+  "n": 67,
+  "example": 66.375,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-56-ring-chamfer-2.0.sc": {
+  "free": "seam",
+  "at": 56,
+  "n": 69,
+  "example": 55.75,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-60-ring-chamfer-1.4.sc": {
+  "free": "seam",
+  "at": 60,
+  "n": 75,
+  "example": 56.5,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-66-chamfer-2.0.sc": {
+  "free": "seam",
+  "at": 66,
+  "n": 126,
+  "example": 69.375,
+  "vmin": 4248.839135199047,
+  "vmax": 4248.839164642288
+ },
+ "post-cross-cut-seam-seam-65-ring-chamfer-2.0.sc": {
+  "free": "seam",
+  "at": 65,
+  "n": 69,
+  "example": 61.375,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-73-ring-chamfer-2.8.sc": {
+  "free": "seam",
+  "at": 73,
+  "n": 215,
+  "example": 69.1875,
+  "vmin": 4033.196893835358,
+  "vmax": 4033.1970118816585
+ },
+ "post-cross-cut-seam-seam-75-chamfer-3.0.sc": {
+  "free": "seam",
+  "at": 75,
+  "n": 123,
+  "example": 71.4375,
+  "vmin": 4055.3568410219664,
+  "vmax": 4055.356928212709
+ },
+ "post-cross-cut-seam-seam-213-chamfer-3.0.sc": {
+  "free": "seam",
+  "at": 213,
+  "n": 123,
+  "example": 209.4375,
+  "vmin": 4055.3568410219664,
+  "vmax": 4055.356928212709
+ },
+ "post-cross-cut-seam-seam-216-ring-chamfer-2.8.sc": {
+  "free": "seam",
+  "at": 216,
+  "n": 215,
+  "example": 211.9375,
+  "vmin": 4033.196893835358,
+  "vmax": 4033.1970118816585
+ },
+ "post-cross-cut-seam-seam-225-chamfer-2.0.sc": {
+  "free": "seam",
+  "at": 225,
+  "n": 126,
+  "example": 228.375,
+  "vmin": 4248.839135199047,
+  "vmax": 4248.839164642288
+ },
+ "post-cross-cut-seam-seam-224-ring-chamfer-2.0.sc": {
+  "free": "seam",
+  "at": 224,
+  "n": 69,
+  "example": 220.375,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-229-ring-chamfer-1.4.sc": {
+  "free": "seam",
+  "at": 229,
+  "n": 75,
+  "example": 225.5,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-231-chamfer-1.0.sc": {
+  "free": "seam",
+  "at": 231,
+  "n": 123,
+  "example": 228.375,
+  "vmin": 4348.689491723153,
+  "vmax": 4348.689497965785
+ },
+ "post-cross-cut-seam-seam-234-chamfer-0.5.sc": {
+  "free": "seam",
+  "at": 234,
+  "n": 126,
+  "example": 234.9375,
+  "vmin": 4372.012027258098,
+  "vmax": 4372.012028745098
+ },
+ "post-cross-cut-seam-seam-233-ring-chamfer-0.5.sc": {
+  "free": "seam",
+  "at": 233,
+  "n": 92,
+  "example": 231.8125,
+  "vmin": 4301.434843931661,
+  "vmax": 4301.434860198061
+ },
+ "post-cross-cut-seam-seam-238-ring-round-2.8-blend-mitre.sc": {
+  "free": "seam",
+  "at": 238,
+  "n": 64,
+  "example": 235.6875,
+  "vmin": 4163.463462384896,
+  "vmax": 4163.463562351869
+ },
+ "post-cross-cut-seam-seam-241-ring-round-2.8-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 241,
+  "n": 64,
+  "example": 242.625,
+  "vmin": 4163.463462384896,
+  "vmax": 4163.463562351869
+ },
+ "post-cross-cut-seam-seam-238-ring-chamfer-2.8-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 238,
+  "n": 215,
+  "example": 236.5625,
+  "vmin": 4033.196893835358,
+  "vmax": 4033.1970118816585
+ },
+ "post-cross-cut-seam-seam-240-ring-chamfer-2.8-blend-corner.sc": {
+  "free": "seam",
+  "at": 240,
+  "n": 215,
+  "example": 242.625,
+  "vmin": 4033.196893835358,
+  "vmax": 4033.1970118816585
+ },
+ "post-cross-cut-seam-seam-238-ring-round-2.0-blend-mitre.sc": {
+  "free": "seam",
+  "at": 238,
+  "n": 67,
+  "example": 236.6875,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-240.25-ring-round-2.0-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 240.25,
+  "n": 67,
+  "example": 242.625,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-241-ring-round-2.0-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 241,
+  "n": 67,
+  "example": 242.625,
+  "vmin": 4233.94569550118,
+  "vmax": 4233.94576499408
+ },
+ "post-cross-cut-seam-seam-239-ring-round-1.4-blend-mitre.sc": {
+  "free": "seam",
+  "at": 239,
+  "n": 73,
+  "example": 237.8125,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-240.75-ring-round-1.4-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 240.75,
+  "n": 73,
+  "example": 242.625,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-242-ring-round-1.4-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 242,
+  "n": 73,
+  "example": 242.625,
+  "vmin": 4271.028211214116,
+  "vmax": 4271.028230200916
+ },
+ "post-cross-cut-seam-seam-239-ring-chamfer-2.0-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 239,
+  "n": 69,
+  "example": 237.875,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-241-ring-chamfer-2.0-blend-corner.sc": {
+  "free": "seam",
+  "at": 241,
+  "n": 69,
+  "example": 242.625,
+  "vmin": 4178.261994065852,
+  "vmax": 4178.262087525888
+ },
+ "post-cross-cut-seam-seam-240-ring-chamfer-1.4-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 240,
+  "n": 75,
+  "example": 239.0625,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-241-ring-chamfer-1.4-blend-corner.sc": {
+  "free": "seam",
+  "at": 241,
+  "n": 75,
+  "example": 242.625,
+  "vmin": 4247.307424437533,
+  "vmax": 4247.307453279159
+ },
+ "post-cross-cut-seam-seam-241-ring-round-0.5-blend-mitre.sc": {
+  "free": "seam",
+  "at": 241,
+  "n": 94,
+  "example": 240.4375,
+  "vmin": 4303.765997415564,
+  "vmax": 4303.766008254105
+ },
+ "post-cross-cut-seam-seam-241.75-ring-round-0.5-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 241.75,
+  "n": 94,
+  "example": 242.625,
+  "vmin": 4303.765997415564,
+  "vmax": 4303.766008254105
+ },
+ "post-cross-cut-seam-seam-242-ring-round-0.5-blend-via-setback.sc": {
+  "free": "seam",
+  "at": 242,
+  "n": 94,
+  "example": 242.625,
+  "vmin": 4303.765997415564,
+  "vmax": 4303.766008254105
+ },
+ "post-cross-cut-seam-seam-241.5-ring-chamfer-0.5-blend-corner-solve.sc": {
+  "free": "seam",
+  "at": 241.5,
+  "n": 92,
+  "example": 241.25,
+  "vmin": 4301.434843931661,
+  "vmax": 4301.434860198061
+ },
+ "post-cross-cut-seam-seam-242-ring-chamfer-0.5-blend-corner.sc": {
+  "free": "seam",
+  "at": 242,
+  "n": 92,
+  "example": 242.625,
+  "vmin": 4301.434843931661,
+  "vmax": 4301.434860198061
+ },
+ "sphere-box-angle-7.5-both-1.5-blend-trim.sc": {
+  "free": "angle",
+  "at": 7.5,
+  "n": 36,
+  "example": 6.1875,
+  "vmin": 4263.299476601084,
+  "vmax": 4263.299476671153
+ },
+ "sphere-box-angle-9-both-1.5-blend-loop.sc": {
+  "free": "angle",
+  "at": 9,
+  "n": 36,
+  "example": 9.5625,
+  "vmin": 4263.299476601084,
+  "vmax": 4263.299476671153
+ },
+ "sphere-box-angle-24-both-0.5-blend-trim.sc": {
+  "free": "angle",
+  "at": 24,
+  "n": 39,
+  "example": 23.0625,
+  "vmin": 4265.8375898770855,
+  "vmax": 4265.83758991376
+ },
+ "sphere-box-angle-26.25-both-0.5-blend-loop.sc": {
+  "free": "angle",
+  "at": 26.25,
+  "n": 39,
+  "example": 26.625,
+  "vmin": 4265.8375898770855,
+  "vmax": 4265.83758991376
+ },
+ "sphere-box-angle-39-both-0.5-blend-loop.sc": {
+  "free": "angle",
+  "at": 39,
+  "n": 39,
+  "example": 38.625,
+  "vmin": 4265.8375898770855,
+  "vmax": 4265.83758991376
+ },
+ "sphere-box-angle-42-both-0.5-blend-trim.sc": {
+  "free": "angle",
+  "at": 42,
+  "n": 39,
+  "example": 45.1875,
+  "vmin": 4265.8375898770855,
+  "vmax": 4265.83758991376
+ },
+ "sphere-box-angle-54-both-1.5-blend-loop.sc": {
+  "free": "angle",
+  "at": 54,
+  "n": 36,
+  "example": 53.0625,
+  "vmin": 4263.299476601084,
+  "vmax": 4263.299476671153
+ },
+ "sphere-box-angle-60-both-1.5-blend-trim.sc": {
+  "free": "angle",
+  "at": 60,
+  "n": 36,
+  "example": 53.0625,
+  "vmin": 4263.299476601084,
+  "vmax": 4263.299476671153
+ },
+ "sphere-box-fillet-0.2-both-30.0-blend-trim.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 3,
+  "example": 45.0,
+  "vmin": 4266.042536355249,
+  "vmax": 4266.042536359598
+ },
+ "sphere-box-fillet-0.2-all-30.0-blend-trim.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 3,
+  "example": 45.0,
+  "vmin": 4265.8762118231,
+  "vmax": 4265.876211827448
+ },
+ "sphere-box-fillet-0.25-all-30.0-blend-loop.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "sphere-box-fillet-0.25-both-30.0-blend-loop.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "sphere-box-fillet-0.7-both-45.0-blend-trim.sc": {
+  "free": "angle",
+  "at": 45.0,
+  "n": 3,
+  "example": 30.0,
+  "vmin": 4265.574149052891,
+  "vmax": 4265.574149116385
+ },
+ "sphere-box-fillet-0.7-all-45.0-blend-trim.sc": {
+  "free": "angle",
+  "at": 45.0,
+  "n": 3,
+  "example": 30.0,
+  "vmin": 4263.700729733762,
+  "vmax": 4263.700729797258
+ },
+ "sphere-box-fillet-0.9-all-45.0-blend-loop.sc": {
+  "free": "angle",
+  "at": 45.0,
+  "n": 3,
+  "example": 30.0,
+  "vmin": 4262.207139903769,
+  "vmax": 4262.207139986204
+ },
+ "sphere-box-fillet-0.9-both-45.0-blend-loop.sc": {
+  "free": "angle",
+  "at": 45.0,
+  "n": 3,
+  "example": 30.0,
+  "vmin": 4265.195538760486,
+  "vmax": 4265.195538842922
+ },
+ "sphere-box-fillet-0.8-junction-18.0-1.0-0.5-0.0.sc": {
+  "free": "angle",
+  "at": 0.0,
+  "n": 1,
+  "example": 45.0,
+  "vmin": 4231.505864009571,
+  "vmax": 4231.505864009571
+ },
+ "sphere-box-fillet-0.8-junction-18.0-1.0-0.5-90.0.sc": {
+  "free": "angle",
+  "at": 90.0,
+  "n": 1,
+  "example": 45.0,
+  "vmin": 4231.505864009571,
+  "vmax": 4231.505864009571
+ },
+ "sphere-box-fillet-0.7-junction-14.0-2.0-0.5-30.0.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 1,
+  "example": 0.0,
+  "vmin": 4230.634050608408,
+  "vmax": 4230.634050608408
+ },
+ "sphere-box-fillet-0.8-junction-18.0-3.0-0.5-0.0.sc": {
+  "free": "angle",
+  "at": 0.0,
+  "n": 1,
+  "example": 45.0,
+  "vmin": 4308.573473700986,
+  "vmax": 4308.573473700986
+ },
+ "sphere-box-fillet-0.9-junction-18.0-3.0-0.5-90.0.sc": {
+  "free": "angle",
+  "at": 90.0,
+  "n": 1,
+  "example": 45.0,
+  "vmin": 4309.533407299019,
+  "vmax": 4309.533407299019
+ },
+ "sphere-box-fillet-1.2-junction-18.0-1.0-0.5-0.0.sc": {
+  "free": "angle",
+  "at": 0.0,
+  "n": 2,
+  "example": 45.0,
+  "vmin": 4236.789996411757,
+  "vmax": 4236.789996411759
+ },
+ "sphere-box-fillet-2.1-junction-18.0-1.0-0.5-90.0.sc": {
+  "free": "angle",
+  "at": 90.0,
+  "n": 1,
+  "example": 45.0,
+  "vmin": 4252.777121722658,
+  "vmax": 4252.777121722658
+ },
+ "sphere-box-fillet-2.1-junction-18.0-1.0-0.5-0.0.sc": {
+  "free": "angle",
+  "at": 0.0,
+  "n": 1,
+  "example": 45.0,
+  "vmin": 4252.777121722658,
+  "vmax": 4252.777121722658
+ },
+ "sphere-box-fillet-2.2-junction-14.0-8.0-0.5-0.0.sc": {
+  "free": "angle",
+  "at": 0.0,
+  "n": 1,
+  "example": 30.0,
+  "vmin": 4389.466111903574,
+  "vmax": 4389.466111903574
+ },
+ "sphere-box-fillet-2.4-junction-14.0-8.0-0.5-30.0.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 1,
+  "example": 0.0,
+  "vmin": 4391.279011719255,
+  "vmax": 4391.279011719255
+ },
+ "sphere-box-fillet-3.5-round-6.0-4.0.sc": {
+  "free": "angle",
+  "at": 0.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "sphere-box-fillet-3.5-vertical-45.0.sc": {
+  "free": "angle",
+  "at": 45.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "sphere-box-fillet-3.5-vertical-329.03624346792645.sc": {
+  "free": "angle",
+  "at": 329.03624346792645,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ },
+ "sphere-box-fillet-3.5-vertical-30.0.sc": {
+  "free": "angle",
+  "at": 30.0,
+  "n": 0,
+  "example": null,
+  "vmin": null,
+  "vmax": null
+ }
+}

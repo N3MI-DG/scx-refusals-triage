@@ -1,0 +1,4 @@
+file,size_parameter,size_mm,volume_mm3,crossing_point,lab_finding
+concave-square-loft-bot-0.2-sag-4.sc,bot,0.2,6703.553148548059,"[-11.023563310434781, -11.023563310434781, 0.14080577850736925]",FacesCross
+concave-square-loft-bot-0.4-sag-4.sc,bot,0.4,6702.723440394845,"[-12.026298858489927, -12.026298858489927, 0.2836994530642914]",FacesCross
+concave-square-loft-bot-0.8-sag-4.sc,bot,0.8,6699.164169352612,"[-13.967132712126299, -13.967132712126304, 0.5764881678155691]",FacesCross
